@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>P2A - Live Evidence Acquisition (Local)</title>
+<style>
+:root{--navy:#0b2f4a;--blue:#1a5f9e;--light:#eef5fb;--line:#d7e3ef;--ink:#1f2937;--muted:#5b6b7a}
+*{box-sizing:border-box} body{margin:0;font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.7;color:var(--ink);background:#f4f7fb}
+.wrap{max-width:1120px;margin:28px auto;padding:0 18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 6px 24px rgba(15,23,42,.06);overflow:hidden}
+.header{background:linear-gradient(135deg,var(--navy),#164e79);color:#fff;padding:28px 32px}
+.header .id{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:4px 10px;border-radius:999px;font-size:13px;margin-bottom:10px}
+.header h1{margin:0 0 6px;font-size:30px;line-height:1.25}.header p{margin:4px 0;color:#dbeafe}
+.content{padding:28px 32px}
+h2{color:var(--navy);margin:28px 0 10px;font-size:22px;border-left:5px solid var(--blue);padding-left:12px}
+h3{color:#1f3a57;margin:18px 0 8px} p{margin:10px 0} ul,ol{margin:8px 0 8px 22px} li{margin:6px 0}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px} th,td{border:1px solid var(--line);padding:10px 12px;vertical-align:top}
+th{background:#edf4fa;color:#163a5a;text-align:left} tr:nth-child(even){background:#fafcff}
+.box{background:var(--light);border:1px solid #cfe0ef;border-radius:10px;padding:14px 16px;margin:12px 0}
+.badge{display:inline-block;background:#e8f2fb;color:#124b7a;border:1px solid #cfe0ef;border-radius:6px;padding:2px 8px;font-size:12px;margin-right:6px}
+a{color:#0b63b6;word-break:break-word} code{background:#f3f6f9;padding:2px 6px;border-radius:4px;font-size:.95em}
+.footer{padding:16px 32px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;background:#fbfdff}
+.checklist li{margin:8px 0}
+@media print{body{background:#fff}.wrap{max-width:none;margin:0;padding:0}.card{box-shadow:none;border:none}.header{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head><body>
+<div class="wrap"><div class="card">
+<div class="header">
+  <div class="id">P2A • Live Response / Acquisition</div>
+  <h1>Live Evidence Acquisition (Local)</h1>
+  <p><strong>Variant:</strong> Baseline Live Triage Case</p>
+  <p><strong>Team Size:</strong> 3 Students &nbsp;|&nbsp; <strong>Suggested Duration:</strong> 2-3 lab sessions</p>
+</div>
+<div class="content"><div class="box"><span class="badge">Live Response / Acquisition</span><span class="badge">3 Students</span><span class="badge">2-3 lab sessions</span></div>
+
+<h2>Scenario</h2>
+<p>A company workstation is suspected of abnormal behavior. The machine is still running, and the incident response team must collect volatile evidence before shutdown. You have one chance to capture the current live state in a forensically sound manner.</p>
+<p>Your team must perform a local live triage on a Windows VM, collect the most important volatile and system artifacts, calculate hashes, and document every action. The final report must prove what was collected, when it was collected, and how integrity was preserved.</p>
+<h2>Image Download Link (Use This Image for the Scenario)</h2>
+<p><strong>Image Name:</strong> Windows VM (Investigation Target) + DFIR Tools</p>
+<p><strong>Image Download Link:</strong> <a href="https://learn.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite">https://learn.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite</a></p>
+<p><strong>How to Use / Extract:</strong>
+Download Sysinternals (optional) and use the DFIR Command Coach reference: https://amr-hafz.github.io/dfir-command-coach/. This project uses a live Windows VM as the evidence source (no pre-built image). You will generate and collect the evidence yourself.</p>
+<h2>Required from Each Team (What Must Be Delivered)</h2>
+<ul>
+<li>A complete <strong>case folder structure</strong> (Evidence / Logs / Screenshots / Hashes / Report).</li>
+<li>A filled <strong>collection log</strong> (timestamp, analyst, host, command/action, output file, hash, notes).</li>
+<li>Collected artifacts: running processes, network connections, system information, Windows event log export, and hash list.</li>
+<li>A <strong>hash verification sheet</strong> (SHA256 for collected files).</li>
+<li>A <strong>short incident report</strong> (4-6 pages minimum) explaining what was found.</li>
+<li>A <strong>timeline of collection actions</strong> (who did what and when).</li>
+<li>Final presentation with screenshots of the main steps.</li>
+</ul>
+<h2>Team Roles (3 Students)</h2>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Main Responsibility</th>
+<th>Required Output from This Student</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Student 1 — Evidence &amp; Documentation Lead</strong></td>
+<td>Handles evidence source, integrity, documentation, and chain of custody.</td>
+<td>Evidence register, hash/integrity sheet, acquisition/opening log, chain-of-custody form.</td>
+</tr>
+<tr>
+<td><strong>Student 2 — Technical Analysis Lead</strong></td>
+<td>Performs the hands-on analysis and extracts artifacts/findings.</td>
+<td>Analysis notes, command/tool log, screenshots, artifact table, technical findings.</td>
+</tr>
+<tr>
+<td><strong>Student 3 — Reporting &amp; Timeline Lead</strong></td>
+<td>Correlates results, builds timeline, and writes the final report.</td>
+<td>Timeline, final report, executive summary, conclusion/limitations section.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Important:</strong> Roles are divided for organization, but every team member must understand the full investigation and be ready to explain any part.</p>
+<h2>Student Task Breakdown (Detailed)</h2>
+<h3>Student 1 — Evidence &amp; Documentation Lead</h3>
+<ul>
+<li>Prepare case folder and naming convention.</li>
+<li>Record system date/time, hostname, analyst name, and case ID.</li>
+<li>Maintain collection log and chain of custody.</li>
+<li>Verify hashes and final package completeness.</li>
+</ul>
+<h3>Student 2 — Technical Analysis Lead</h3>
+<ul>
+<li>Perform live acquisition commands (processes, network, system info, event logs).</li>
+<li>Save outputs with correct names and locations.</li>
+<li>Capture screenshots for every major command/action.</li>
+<li>Note any errors or limitations during collection.</li>
+</ul>
+<h3>Student 3 — Reporting &amp; Timeline Lead</h3>
+<ul>
+<li>Explain Order of Volatility and why command order matters.</li>
+<li>Write the report: what each artifact proves and what it does not prove.</li>
+<li>Build the action timeline and final submission package.</li>
+</ul>
+<h2>What the Team Must Submit (Final Package)</h2>
+<p>Each team must submit one organized folder (or ZIP) containing the following:</p>
+<ol>
+<li><strong>Final Investigation Report (PDF or DOCX)</strong> — professional report with all required sections listed below.</li>
+<li><strong>Evidence Register</strong> — list of all evidence items (name, source/link, size/hash if available, who handled it).</li>
+<li><strong>Chain of Custody Form</strong> — who received/accessed the evidence, date/time, action performed.</li>
+<li><strong>Technical Work Log</strong> — commands used, tools used, settings/filters used, and analysis steps.</li>
+<li><strong>Screenshots Folder</strong> — clear screenshots with captions (file names must be meaningful).</li>
+<li><strong>Artifact/Findings Table</strong> — structured table of findings with evidence reference for each finding.</li>
+<li><strong>Timeline Table</strong> — chronological timeline (at least the minimum required for the project).</li>
+<li><strong>Team Contribution Sheet</strong> — one page stating exactly what each student did.</li>
+<li><strong>Presentation (5-8 slides)</strong> — short summary for defense/presentation.</li>
+</ol>
+<h3>Required Sections Inside the Final Report</h3>
+<ul>
+<li>Cover page (project ID, title, team members, IDs, date)</li>
+<li>Executive summary (what happened / what was found)</li>
+<li>Case scenario and investigation objective</li>
+<li>Evidence list and integrity/handling notes</li>
+<li>Methodology (tools and steps)</li>
+<li>Detailed findings (each finding supported by evidence)</li>
+<li>Timeline (table)</li>
+<li>Analysis and correlation</li>
+<li>Conclusion</li>
+<li>Limitations / assumptions</li>
+<li>Recommendations / next steps</li>
+<li>Appendix (screenshots, logs, hashes)</li>
+</ul>
+<div class="footer">DFIR Practical Project • AASTMT • Team submission package must include report, evidence log, screenshots, timeline, and presentation.</div>
+</div></div>
+</body></html>

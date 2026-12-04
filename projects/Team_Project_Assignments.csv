@@ -1,0 +1,16 @@
+﻿Team Name,Project Code,Project,Scenario,Project File
+Totally Spies,P5A,File System Artifact Analysis,FAT File System Investigation Case,13_P5A - File System Artifact Analysis - FAT File System Investigation Case.html
+Farouk & salma,P7A,Windows Registry Investigation,System Profiling Case,19_P7A - Windows Registry Investigation - System Profiling Case.html
+OMG,P3B,Remote Evidence Acquisition & Triage,Remote Collection Failure (Limitation Report),08_P3B - Remote Evidence Acquisition & Triage - Remote Collection Failure (Professional Limitation Report).html
+FORYYI,P3C,Remote Evidence Acquisition & Triage,Two-Host Remote Comparison Case,09_P3C - Remote Evidence Acquisition & Triage - Two-Host Remote Comparison Case.html
+SphinXploit,P5B,File System Artifact Analysis,EXT File System Investigation Case,14_P5B - File System Artifact Analysis - EXT File System Investigation Case.html
+Investigators,P2B,Live Evidence Acquisition (Local),Live Triage + Memory Capture Case,05_P2B - Live Evidence Acquisition (Local) - Live Triage + Memory Capture Case.html
+Team 10,P8B,Network Traffic Investigation,TCP Stream Reconstruction Case,23_P8B - Network Traffic Investigation - TCP Stream Reconstruction Case.html
+Forensix,P10B,Integrated DFIR Capstone,Memory + Network + Timeline Case,29_P10B - Integrated DFIR Capstone - Memory + Network + Timeline Case.html
+Red team,P7B,Windows Registry Investigation,Persistence / Autorun Hunt Case,20_P7B - Windows Registry Investigation - Persistence - Autorun Hunt Case.html
+forensics,P9B,Memory Forensics Triage,Network & Malfind Triage Case,26_P9B - Memory Forensics Triage - Network & Malfind Triage Case.html
+HexDump,P5C,File System Artifact Analysis,FAT vs EXT Comparative Case,15_P5C - File System Artifact Analysis - FAT vs EXT Comparative Case.html
+The Unemployed Investigators,P4A,Forensic Image Examination (Disk),Windows Disk Image Case Examination,10_P4A - Forensic Image Examination (Disk) - Windows Disk Image Case Examination.html
+Low Driven,P1B,Timeline Reconstruction & Evidence Reasoning,Internal Data Misuse Case,02_P1B - Timeline Reconstruction & Evidence Reasoning - Internal Data Misuse Case.html
+Team (Marwan Salah / Salaheldin Mostafa / Karim Adel & Ahmed Tamer),P8A,Network Traffic Investigation,HTTP Traffic Analysis Case,22_P8A - Network Traffic Investigation - HTTP Traffic Analysis Case.html
+DFIR (AMG),P7C,Windows Registry Investigation,Accounts & System Context Case,21_P7C - Windows Registry Investigation - Accounts & System Context Case.html
