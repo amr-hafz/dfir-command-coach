@@ -14,3 +14,12 @@ The Unemployed Investigators,P4A,Forensic Image Examination (Disk),Windows Disk 
 Low Driven,P1B,Timeline Reconstruction & Evidence Reasoning,Internal Data Misuse Case,02_P1B - Timeline Reconstruction & Evidence Reasoning - Internal Data Misuse Case.html
 Team (Marwan Salah / Salaheldin Mostafa / Karim Adel & Ahmed Tamer),P8A,Network Traffic Investigation,HTTP Traffic Analysis Case,22_P8A - Network Traffic Investigation - HTTP Traffic Analysis Case.html
 DFIR (AMG),P7C,Windows Registry Investigation,Accounts & System Context Case,21_P7C - Windows Registry Investigation - Accounts & System Context Case.html
+Karf,P6C,Windows Registry Investigation,USB and User Correlation Case,18_P6C - Windows Registry Investigation - USB and User Correlation Case.html
+Salma and Farouk,P3A,Remote Evidence Acquisition & Triage,Successful Remote Triage Case,07_P3A - Remote Evidence Acquisition & Triage - Successful Remote Triage Case.html
+YIS,P8C,Network Traffic Investigation,Mini Network Incident Report Case,24_P8C - Network Traffic Investigation - Mini Network Incident Report Case.html
+Sobya,P9A,Memory Forensics Triage,Process Investigation Case,25_P9A - Memory Forensics Triage - Process Investigation Case.html
+DOS,P4B,Forensic Image Examination (Disk),Partition Layout & MBR-GPT Analysis Case,11_P4B - Forensic Image Examination (Disk) - Partition Layout & MBR-GPT Analysis Case.html
+Salman,P1C,Timeline Reconstruction & Evidence Reasoning,Competing Hypotheses Case,03_P1C - Timeline Reconstruction & Evidence Reasoning - Competing Hypotheses Case.html
+ForensiX,P2A,Live Evidence Acquisition (Local),Baseline Live Triage Case,04_P2A - Live Evidence Acquisition (Local) - Baseline Live Triage Case.html
+Sharkawy team,P10C,Integrated DFIR Capstone,Full Multi-Source DFIR Case,30_P10C - Integrated DFIR Capstone - Full Multi-Source DFIR Case.html
+Number one,P6A,Windows Registry Investigation,USB Device Usage Case,16_P6A - Windows Registry Investigation - USB Device Usage Case.html
