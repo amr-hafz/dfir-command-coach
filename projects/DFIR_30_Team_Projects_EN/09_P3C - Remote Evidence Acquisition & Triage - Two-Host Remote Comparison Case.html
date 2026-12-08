@@ -36,10 +36,10 @@ a{color:#0b63b6;word-break:break-word} code{background:#f3f6f9;padding:2px 6px;b
 <p>Two workstations in the same department show different behavior. One appears normal, while the other is suspected of suspicious activity. Your team must perform remote triage on both systems and compare the results.</p>
 <p>The goal is to identify meaningful differences and determine whether the suspicious host shows indicators that justify escalation.</p>
 <h2>Image Download Link (Use This Image for the Scenario)</h2>
-<p><strong>Image Name:</strong> PowerShell Remoting Reference (Microsoft)</p>
-<p><strong>Image Download Link:</strong> <a href="https://learn.microsoft.com/en-us/powershell/scripting/security/remoting/running-remote-commands">https://learn.microsoft.com/en-us/powershell/scripting/security/remoting/running-remote-commands</a></p>
+<p><strong>Image Name:</strong> Two Windows 11 VMs (Host A + Host B) — cloned from the pre-built Windows 11 Development Environment VM</p>
+<p><strong>Image Download Link:</strong> <a href="https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/">https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/</a></p>
 <p><strong>How to Use / Extract:</strong>
-Use PowerShell Remoting reference. The evidence source is remote triage output from two lab hosts (or two collection times).</p>
+Download and import the pre-built Windows 11 development environment VM, then clone it twice to create <strong>Host A</strong> and <strong>Host B</strong>. Place both VMs on the same internal/host-only network, enable PowerShell Remoting on both, and collect remote triage from each host for comparison. If you prefer a clean install, use the Windows 11 Enterprise Evaluation ISO: <a href="https://www.microsoft.com/en-us/evalcenter/download-windows-11-enterprise">https://www.microsoft.com/en-us/evalcenter/download-windows-11-enterprise</a>. PowerShell Remoting reference: <a href="https://learn.microsoft.com/en-us/powershell/scripting/security/remoting/running-remote-commands">https://learn.microsoft.com/en-us/powershell/scripting/security/remoting/running-remote-commands</a></p>
 <h2>Required from Each Team (What Must Be Delivered)</h2>
 <ul>
 <li>Two separate evidence folders (Host A / Host B) with logs and outputs.</li>

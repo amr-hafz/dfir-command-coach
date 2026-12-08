@@ -36,10 +36,10 @@ a{color:#0b63b6;word-break:break-word} code{background:#f3f6f9;padding:2px 6px;b
 <p>During an incident response, remote evidence collection may fail because of permissions, network restrictions, firewall rules, or disabled services. In this project, your team will attempt remote triage and handle a failure professionally.</p>
 <p>A failed collection attempt is not a failed project if the team documents the issue correctly, preserves evidence of the attempt, and proposes a safe alternative.</p>
 <h2>Image Download Link (Use This Image for the Scenario)</h2>
-<p><strong>Image Name:</strong> PowerShell Remoting Reference (Microsoft)</p>
-<p><strong>Image Download Link:</strong> <a href="https://learn.microsoft.com/en-us/powershell/scripting/security/remoting/running-remote-commands">https://learn.microsoft.com/en-us/powershell/scripting/security/remoting/running-remote-commands</a></p>
+<p><strong>Image Name:</strong> Windows 11 Development Environment VM (remote target for the failure test)</p>
+<p><strong>Image Download Link:</strong> <a href="https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/">https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/</a></p>
 <p><strong>How to Use / Extract:</strong>
-Use Microsoft PowerShell Remoting documentation. The evidence source is a lab remote-collection attempt (including failed connection evidence).</p>
+Download and import the pre-built Windows 11 development environment VM and use it as the remote target. Create a controlled remote-collection failure (for example: disable WinRM, block the required firewall port, or use incorrect credentials), then capture the real error message and document your troubleshooting. Alternative clean install: <a href="https://www.microsoft.com/en-us/evalcenter/download-windows-11-enterprise">https://www.microsoft.com/en-us/evalcenter/download-windows-11-enterprise</a>. PowerShell Remoting reference: <a href="https://learn.microsoft.com/en-us/powershell/scripting/security/remoting/running-remote-commands">https://learn.microsoft.com/en-us/powershell/scripting/security/remoting/running-remote-commands</a></p>
 <h2>Required from Each Team (What Must Be Delivered)</h2>
 <ul>
 <li>Remote attempt log (time, target, account, command, result).</li>
